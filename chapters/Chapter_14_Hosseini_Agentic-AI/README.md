@@ -1,6 +1,6 @@
 # Chapter 14 — Agentic AI in Construction: Frameworks, Use Cases and Practical Governance
 
-**Authors:** M. Reza Hosseini, Mohamad Kassem, Ruoxin Xiong, Bree Trevena  
+**Authors:** M. Reza Hosseini, Mohamad Kassem, Ruoxin Xiong  
 **Part:** Part III: Data, Infrastructure and Applied AI Capabilities  
 **Status:** Manuscript delivered to the publisher, November 2026; in production
 
@@ -18,7 +18,7 @@ Artificial intelligence (AI) agents represent a fundamental shift from passive s
 
 ## Citation
 
-M. Reza Hosseini, Mohamad Kassem, Ruoxin Xiong, Bree Trevena (forthcoming). Agentic AI in Construction: Frameworks, Use Cases and Practical Governance. In M. R. Hosseini, M. Kassem, H. Dang, M. J. Skibniewski & H. Li (Eds.), *AI Integration in AEC Education: Frameworks, Tools, and Pedagogical Applications*. Routledge.
+M. Reza Hosseini, Mohamad Kassem, Ruoxin Xiong (forthcoming). Agentic AI in Construction: Frameworks, Use Cases and Practical Governance. In M. R. Hosseini, M. Kassem, H. Dang, M. J. Skibniewski & H. Li (Eds.), *AI in AEC Education: Frameworks, Tools and Applications*. Routledge.
 
 ## Licence
 

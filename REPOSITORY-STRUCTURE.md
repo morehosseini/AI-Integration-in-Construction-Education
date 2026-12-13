@@ -1,6 +1,6 @@
 # Repository structure
 
-This repository holds the companion material for the book *AI Integration in AEC Education: Frameworks, Tools, and Pedagogical Applications*. Everything is organised by chapter.
+This repository holds the companion material for the book *AI in AEC Education: Frameworks, Tools and Applications*. Everything is organised by chapter.
 
 ## Top level
 

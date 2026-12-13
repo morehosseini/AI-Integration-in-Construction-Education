@@ -20,7 +20,7 @@ The chapter distinguishes AI-assisted programming from low-code, no-code and aut
 
 ## Citation
 
-M. Reza Hosseini, Xiang Xie, Manuel Herrera, Mohamad Kassem (forthcoming). AI-Assisted Programming in Construction Education. In M. R. Hosseini, M. Kassem, H. Dang, M. J. Skibniewski & H. Li (Eds.), *AI Integration in AEC Education: Frameworks, Tools, and Pedagogical Applications*. Routledge.
+M. Reza Hosseini, Xiang Xie, Manuel Herrera, Mohamad Kassem (forthcoming). AI-Assisted Programming in Construction Education. In M. R. Hosseini, M. Kassem, H. Dang, M. J. Skibniewski & H. Li (Eds.), *AI in AEC Education: Frameworks, Tools and Applications*. Routledge.
 
 ## Licence
 
@@ -333,7 +333,7 @@ Choose the path that matches your goals:
 @incollection{hosseini2026ai,
   author    = {Hosseini, M. Reza and Xie, Xiang and Herrera, Manuel and Kassem, Mohamad},
   title     = {AI-Assisted Programming in Construction Education},
-  booktitle = {AI Integration in AEC Education: Frameworks, Tools, and Pedagogical Applications},
+  booktitle = {AI in AEC Education: Frameworks, Tools and Applications},
   editor    = {Hosseini, M. Reza and Kassem, Mohamad and Dang, Hongtao and Skibniewski, Miroslaw J. and Li, Heng},
   publisher = {Routledge},
   note      = {Forthcoming}
@@ -343,5 +343,5 @@ Choose the path that matches your goals:
 ---
 
 <p align="center">
-  <em>Part of</em> <a href="../../../"><strong>AI Integration in AEC Education</strong></a> · <em>Part III: Data, Infrastructure and Applied AI Capabilities</em>
+  <em>Part of</em> <a href="../../../"><strong>AI in AEC Education</strong></a> · <em>Part III: Data, Infrastructure and Applied AI Capabilities</em>
 </p>
