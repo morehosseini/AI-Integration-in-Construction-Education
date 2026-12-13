@@ -1,6 +1,6 @@
 # Book information
 
-**Title:** AI Integration in AEC Education: Frameworks, Tools, and Pedagogical Applications  
+**Title:** AI in AEC Education: Frameworks, Tools and Applications  
 **Publisher:** Routledge / Taylor & Francis  
 **Editors:** M. Reza Hosseini, Mohamad Kassem, Hongtao Dang, Miroslaw J. Skibniewski, Heng Li  
 **Status:** Manuscript delivered to the publisher, November 2026; in production
@@ -34,7 +34,7 @@ Titles, authors and part titles are those of the delivered manuscript (15 chapte
 | 11 | Data Centres for the AI Era: A Construction Manager’s Guide | M. Reza Hosseini, Ania Khodabakhshian, Brooks H. Smith, Abdolmajid Erfani, Manideep Tummalapudi |
 | 12 | AI-Assisted Programming in Construction Education | M. Reza Hosseini, Xiang Xie, Manuel Herrera, Mohamad Kassem |
 | 13 | Digital Twins as Pedagogical Tools for Construction 4.0 | Jenn McArthur |
-| 14 | Agentic AI in Construction: Frameworks, Use Cases and Practical Governance | M. Reza Hosseini, Mohamad Kassem, Ruoxin Xiong, Bree Trevena |
+| 14 | Agentic AI in Construction: Frameworks, Use Cases and Practical Governance | M. Reza Hosseini, Mohamad Kassem, Ruoxin Xiong |
 
 ### Part IV: Capstone
 
